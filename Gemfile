@@ -6,5 +6,5 @@ source 'https://rubygems.org'
 gemspec
 
 platforms :mri do
-  gem 'padded_cell', '~> 0.2'
+  gem 'padded_cell', '~> 0.6'
 end
